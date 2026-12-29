@@ -2,6 +2,8 @@
 
 Tonebind is a free local music player for Windows x64. This release includes library browsing, playlists and queue, an equalizer, ReplayGain, output selection, and English, German and Persian interfaces. No account or activation is required.
 
+Windows Version 1 plays MP3, FLAC and PCM WAV. AAC-encoded tracks, including M4A files that contain AAC audio, are unsupported.
+
 The installer offers shared and current-user install scopes and places Tonebind.exe and Uninstall.exe directly in the program folder. Upgrades keep the existing location and scope. Setup presents the freeware agreement. Uninstall keeps application data by default and offers an explicit removal option for the initiating user.
 
 ## Downloads

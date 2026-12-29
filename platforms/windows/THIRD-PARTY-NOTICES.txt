@@ -24,7 +24,7 @@ https://github.com/electron/electron/blob/v45.8.2/DEPS
 https://chromium.googlesource.com/chromium/src/+/refs/tags/156.0.8078.159/DEPS
 https://chromium.googlesource.com/chromium/third_party/ffmpeg/+/9db86ce5b5b454dfc96c435f9f0723012980c37f
 https://github.com/electron/electron/tree/v45.8.2/patches
-https://github.com/electron/electron/blob/v45.8.2/build/args/release.gn
+https://github.com/electron/electron/blob/v45.8.2/build/args/ffmpeg.gn
 
 JavaScript dependencies
 PACKAGE-CONTENTS.json lists the bundled packages and where to find their
@@ -40,4 +40,10 @@ FFmpeg source access
 On the public release page for this version, download
 Tonebind-v1.0.0-FFmpeg-Source-x64.zip alongside Setup and Portable. The source archive
 includes build and replacement instructions. Match it to the release using
-SHA256SUMS.txt. The release page is pending approval.
+SHA256SUMS.txt.
+
+This package uses Electron's official Chromium-branded FFmpeg asset.
+https://github.com/electron/electron/releases/download/v45.8.2/ffmpeg-v45.8.2-win32-x64.zip
+Installed ffmpeg.dll SHA-256: 22996d33741bc8eeea2417d739d22b73fe810647303c14b5843196268c8ba4d7
+The DLL omits AAC and H.264 decoders. Electron can still decode H.264
+through another path on Windows.

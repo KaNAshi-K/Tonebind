@@ -11,6 +11,8 @@ A free, offline music player for your local music collection. Tonebind is propri
 
 Windows 11 x64 was used for verification. The Windows builds are unsigned, and Windows 10 compatibility remains unverified. See [Windows system requirements and downloads](platforms/windows/README.md), [installation](platforms/windows/INSTALLATION.md), and [known issues](platforms/windows/KNOWN-ISSUES.md).
 
+Windows Version 1 plays MP3, FLAC and PCM WAV. AAC-encoded tracks, including M4A files that contain AAC audio, are unsupported.
+
 **Android** is in development.
 
 ## Listen and organize

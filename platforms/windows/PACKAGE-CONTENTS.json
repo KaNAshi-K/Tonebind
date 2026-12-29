@@ -110,5 +110,11 @@
         "node_modules/win-guid/LICENSE.txt"
       ]
     }
-  ]
+  ],
+  "ffmpeg": {
+    "branding": "Chromium",
+    "asset": "https://github.com/electron/electron/releases/download/v45.8.2/ffmpeg-v45.8.2-win32-x64.zip",
+    "archive_sha256": "4b751554d9d914290c8292622df5997cfa8fd5055b63d1704b601bcf051418f1",
+    "dll_sha256": "22996d33741bc8eeea2417d739d22b73fe810647303c14b5843196268c8ba4d7"
+  }
 }
