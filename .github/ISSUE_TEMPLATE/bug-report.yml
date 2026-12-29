@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a problem using Tonebind
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows
+        - Android
+        - iOS
+        - General
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Tonebind version, Windows version, and Setup or Portable
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Steps, expected behavior, and observed behavior
+      description: Remove personal paths, music metadata, artwork and credentials before posting. Use private vulnerability reporting for security issues.
+    validations:
+      required: true

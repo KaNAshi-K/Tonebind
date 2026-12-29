@@ -1,0 +1,43 @@
+Tonebind third-party notices
+
+Electron and Chromium
+The Windows runtime is provided by Electron. Its license and the Chromium
+component notices are included at the top level of the application folder as
+LICENSE and LICENSES.chromium.html.
+The packaged executable embeds the Tonebind icon in the verified runtime.
+https://github.com/electron/electron/releases/tag/v45.8.2
+
+FFmpeg
+This software uses code of FFmpeg, licensed under the GNU Lesser General Public
+License version 2.1 or later, in the separately supplied ffmpeg.dll. See the
+FFmpeg entry in LICENSES.chromium.html and the source/build references below.
+The complete LGPL 2.1 text is in licenses/FFmpeg-LGPL-2.1.txt.
+https://www.ffmpeg.org/
+https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+Electron v45.8.2 uses Chromium 156.0.8078.159 and Node.js 24.24.0. It uses Chromium's FFmpeg revision
+9db86ce5b5b454dfc96c435f9f0723012980c37f, with Electron's tagged FFmpeg and
+Chromium patches. The upstream source, patch set and build configuration are at
+these pinned references. Public download remains gated on matching source and
+build materials being available with the binaries.
+https://github.com/electron/electron/blob/v45.8.2/DEPS
+https://chromium.googlesource.com/chromium/src/+/refs/tags/156.0.8078.159/DEPS
+https://chromium.googlesource.com/chromium/third_party/ffmpeg/+/9db86ce5b5b454dfc96c435f9f0723012980c37f
+https://github.com/electron/electron/tree/v45.8.2/patches
+https://github.com/electron/electron/blob/v45.8.2/build/args/release.gn
+
+JavaScript dependencies
+PACKAGE-CONTENTS.json lists the bundled packages and where to find their
+license files, relative to resources/app. Those files retain the upstream
+copyright and license text.
+
+Windows setup
+Tonebind setup uses NSIS 3.11 with zlib compression. See the NSIS contributors'
+zlib/libpng license and attribution information in licenses/NSIS-3.11.txt.
+https://nsis.sourceforge.io/License
+
+FFmpeg source access
+On the public release page for this version, download
+Tonebind-v1.0.0-FFmpeg-Source-x64.zip alongside Setup and Portable. The source archive
+includes build and replacement instructions. Match it to the release using
+SHA256SUMS.txt. The release page is pending approval.

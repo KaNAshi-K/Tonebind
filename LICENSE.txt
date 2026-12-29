@@ -1,0 +1,35 @@
+Tonebind Freeware License Agreement
+
+Product: Tonebind
+Publisher and developer: KaNAshi
+
+1. Permission
+You may download, install and use the official Tonebind application free of
+charge for personal or commercial purposes. The application requires no
+account, subscription or activation. This grant covers the version distributed
+with these terms. Future versions or separate products may use different terms. A change to future
+terms does not withdraw permissions already granted for this version.
+
+2. Tonebind code and branding
+Tonebind's own code and branding remain proprietary. The distribution grants
+no ownership interest or license to the project's private source repository.
+Apart from this permission, rights in Tonebind's own work are reserved, subject
+to applicable law and section 3. Get separate permission before redistributing
+Tonebind itself or using the Tonebind name or logo to endorse another product.
+
+3. Third-party components
+Third-party components remain under their respective licenses. See
+THIRD-PARTY-NOTICES.txt and the included license texts. In particular, FFmpeg
+is supplied under the GNU Lesser General Public License version 2.1 or later.
+FFmpeg remains the work of its respective copyright holders, identified in
+its source and notices. You may modify the combined work for your own use
+and reverse engineer it to debug these modifications as provided by the LGPL.
+Nothing here restricts applicable third-party rights to copy, redistribute,
+modify or replace those components, or to reverse engineer for debugging such
+modifications. If these terms conflict with a third-party license, that
+license controls for its covered component and its associated rights.
+
+4. Warranty
+Tonebind is provided as is, without warranties to the extent applicable law
+allows. Mandatory rights and remedies, including mandatory consumer rights,
+continue to apply.
